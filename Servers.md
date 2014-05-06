@@ -1,0 +1,76 @@
+## alexandria.lighthouse.cs
+* **OS:** Ubuntu 12.10
+* **IP:** 172.16.7.120
+* **User:** watchman
+* **Password:** watchman
+
+#### Сервисы: 
+* ~~<http://git.lighthouse.cs> - Git репозиторий~~ Перенесено на [bitbucket](https://bitbucket.org/lhcs/lighthouse)
+* ~~<http://gitlab.lighthouse.cs> - Gitlab~~ Перенесено на [bitbucket](https://bitbucket.org/lhcs/lighthouse)
+* ~~<http://teamcity.lighthouse.cs> - CI сервер TeamCity~~ Перенесено на guia.lighthouse.cs
+* ~~\*.*[env]*.webfront.lighthouse.cs - Хосты фронта для разных окружений~~ Перенесено на coquille.lighthouse.cs
+* ~~\*.*[env]*.api.lighthouse.cs - Хосты бекенда для разных окружений~~ Перенесено на coquille.lighthouse.cs
+
+**env** может быть следующим: *staging*, *autotest*, *dev*
+
+## bellrock.lighthouse.cs
+* **OS:** Ubuntu 12.10
+* **IP:** 172.16.7.111
+* **User:** watchman
+* **Password:** watchman
+
+#### Сервисы:
+* Build agent для TeamCity для запуска PHPUnit тестов
+
+## coquille.lighthouse.cs
+* **OS:** Ubuntu 12.04
+* **IP:** 37.200.65.151
+* **User:** watchman
+* **Password:** watchman
+
+#### Сервисы:
+* Хост для всех доменов *.lh.cs
+
+## dorset.lighthouse.cs
+* **OS:** Ubuntu 12.04
+* **IP:** 37.200.69.32
+* **User:** teamcity
+* **Password:** A1234567a
+
+#### Сервисы:
+* Build agent для TeamCity для запуска PHPUnit тестов
+
+## faro.lighthouse.cs
+* **OS:** CentOS 5.9
+* **IP:** 46.182.30.189
+* **User:** watchman
+* **Password:** watchman
+
+#### Сервисы:
+* Centrum
+
+## guia.lighthouse.cs
+* **OS:** Ubuntu 12.04
+* **IP:** 178.132.203.223
+* **User:** watchman
+* **Password:** watchman
+
+#### Сервисы:
+* Teamcity server
+
+## CS-LIGHTHOUSE-W
+* **OS:** Windows 7
+* **IP:** 172.16.7.112
+* **User:** teamcity
+* **Password:** A1234567a  
+Domain должен быть пустой
+
+## CS-DEV-WS172864
+* **OS:** Windows 7
+* **IP:** динамический, использовать доменное имя cs-dev-ws172864
+* **User:** teamcity
+* **Password:** A1234567a  
+Domain должен быть пустой
+
+#### Сервисы:
+* Build agent для TeamCity для *autotests* и *client side unit tests*

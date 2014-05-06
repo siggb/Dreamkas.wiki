@@ -1,1 +1,2 @@
-Welcome to the lighthouse wiki!
+* [Серверы](Servers)
+* [Деплой](Deploy)
