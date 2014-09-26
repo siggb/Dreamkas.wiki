@@ -26,3 +26,15 @@ bundle install
 * Деплой на *staging* - ```bundle exec cap staging deploy```
 * Деплой на *autotests* - ```bundle exec cap autotests deploy```
 * Очистить базу на *staging* - ```bundle exec cap staging symfony:doctrine:mongodb:schema:recreate```
+
+#### Деплой на произвольный хост
+```
+cd backend
+cap deploy -S host=HOST_NAME
+```
+
+#### Очистка базы на произвольном хосте
+```
+cd backend
+cap symfony:env:init -S host=HOST_NAME
+```
