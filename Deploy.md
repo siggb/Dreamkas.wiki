@@ -13,6 +13,11 @@ apt-get install ruby1.9.1-dev
 gem install bundler
 ```
 
+#### Mac OS X
+```
+gem install bundler
+```
+
 ### Установка capistrano
 ```
 cd <yourproject_path>/backend
