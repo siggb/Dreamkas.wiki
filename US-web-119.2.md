@@ -4,4 +4,4 @@
 
 [прототип](http://ux.lighthouse.pro/#p=shop_list)
 
-[[сценарий|Scenario-13]]
+[[сценарий|Scenario-14]]
