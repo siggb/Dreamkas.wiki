@@ -39,7 +39,7 @@
 
 * в протокольном методе отрабатываем посимвольный ввод:
 
-- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
+`- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
 {
     NSLog(@"- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text");
     NSLog(@"-> text = %@", text);
@@ -77,6 +77,6 @@
     }
     
     return YES;
-}
+}`
 
 * sdf
