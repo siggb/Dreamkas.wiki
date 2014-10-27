@@ -39,12 +39,12 @@
 
 * в протокольном методе отрабатываем посимвольный ввод:
 
-`- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
+`-(BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
 {
     NSLog(@"- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text");
-    NSLog(@"-> text = %@", text);
+    NSLog(@"-> text = %@", text);`
     
-    // помещаем в массив таймштамп
+    `// помещаем в массив таймштамп
     [timeArray addObject:[NSDate date]];
     
     // если пришел спец.символ конца строки - обновляем таблицу
