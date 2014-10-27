@@ -97,3 +97,5 @@
 #define AVER_TIMEINTERVAL_BETWEEN_CHARS 0.05f
 #define SPECIAL_EOS_CHAR                @"$"
 ```
+
+Полный проект здесь: [here](https://drive.google.com/a/crystals.ru/file/d/0B29lcNJHSMieazdVV0ZEMHZieDQ/view?usp=sharing).
