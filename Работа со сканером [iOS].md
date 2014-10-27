@@ -39,7 +39,7 @@
 
 * в протокольном методе отрабатываем посимвольный ввод:
 
-```
+```objc
 - (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
 {
     NSLog(@"- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text");
