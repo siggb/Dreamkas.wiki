@@ -28,10 +28,10 @@
 * сканер считывает коды посимвольно - следовательно, в поля ввода символы так же вводятся посимвольно (интервал ввода ~0.01-0.03 сек)
 * чтобы скрыть клавиатуру у UITextView надо проделать следующее:
 
-`// кастомный слой ввода, который показывается всегда, если в поле вводится текст`
-`// (даже если поле скрыто) -> поэтому высота минимальная`
-`UIView *inp_view = [[UIView alloc] initWithFrame:CGRectMake(0, 0, 768, 0.01f)];`
-`[inp_view setBackgroundColor:[UIColor yellowColor]];`
+`// кастомный слой ввода, который показывается всегда, если в поле вводится текст
+// (даже если поле скрыто) -> поэтому высота минимальная
+UIView *inp_view = [[UIView alloc] initWithFrame:CGRectMake(0, 0, 768, 0.01f)];
+[inp_view setBackgroundColor:[UIColor yellowColor]];`
     
 `// присваиваем слой ввода и скрываем`
 `[self.hiddenTextView setInputView:inp_view];`
