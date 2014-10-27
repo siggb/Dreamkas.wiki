@@ -39,14 +39,13 @@
 
 * в протокольном методе отрабатываем посимвольный ввод:
 
-`-(BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
+- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
 {
     NSLog(@"- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text");
-    NSLog(@"-> text = %@", text);`
-    
-    `// помещаем в массив таймштамп
+    NSLog(@"-> text = %@", text);
+
+    // помещаем в массив таймштамп
     [timeArray addObject:[NSDate date]];
-    
     // если пришел спец.символ конца строки - обновляем таблицу
     if ([text isEqualToString:SPECIAL_EOS_CHAR]) {
         [self.tableViewItem reloadData];
@@ -67,7 +66,7 @@
         if (interval <= AVER_TIMEINTERVAL_BETWEEN_CHARS) {
             [(NSMutableString*)dataArray.lastObject appendString:text];
             
-            // здесь обновлять таблицу можно, но накладнодж/
+            // здесь обновлять таблицу можно, но накладно
             //[self.tableViewItem reloadData];
         }
         else {
@@ -78,6 +77,6 @@
     }
     
     return YES;
-}`
+}
 
 * sdf
