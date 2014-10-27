@@ -40,14 +40,11 @@
 * в протокольном методе отрабатываем посимвольный ввод:
 
 > -(BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
-
 > {
 >     NSLog(@"- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text");
 >     NSLog(@"-> text = %@", text);
-
 >     // помещаем в массив таймштамп
 >     [timeArray addObject:[NSDate date]];
-
 >     // если пришел спец.символ конца строки - обновляем таблицу
 >     if ([text isEqualToString:SPECIAL_EOS_CHAR]) {
 >         [self.tableViewItem reloadData];
