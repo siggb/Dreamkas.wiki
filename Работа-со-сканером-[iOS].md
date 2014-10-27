@@ -37,4 +37,47 @@
 >     [self.hiddenTextView setInputView:inp_view];
 >     [self.hiddenTextView setHidden:YES];
 
+* в протокольном методе отрабатываем посимвольный ввод:
+
+> - (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text
+> {
+>     NSLog(@"- (BOOL)textView:(UITextView *)textView shouldChangeTextInRange:(NSRange)range replacementText:(NSString *)text");
+>     NSLog(@"-> text = %@", text);
+>     
+>     // помещаем в массив таймштамп
+>     [timeArray addObject:[NSDate date]];
+>     
+>     // если пришел спец.символ конца строки - обновляем таблицу
+>     if ([text isEqualToString:SPECIAL_EOS_CHAR]) {
+>         [self.tableViewItem reloadData];
+>     }
+>     else if (timeArray.count == 1) {
+>         // если пришел первый символ - помещаем его в массив данных
+>         [dataArray addObject:[NSMutableString stringWithString:text]];
+>     }
+>     else if (timeArray.count > 1) {
+>         // если пришел не первый символ
+>         NSDate *second_date = timeArray.lastObject;
+>         NSDate *first_date = timeArray[timeArray.count-2];
+>         double interval = [second_date timeIntervalSinceDate:first_date];
+>         NSLog(@"interval = %f", interval);
+>         
+>         // в случае, если интервал между текущим и предыдущим таймштампами меньше константы -
+>         // - значит ввод символов текущего кода
+>         if (interval <= AVER_TIMEINTERVAL_BETWEEN_CHARS) {
+>             [(NSMutableString*)dataArray.lastObject appendString:text];
+>             
+>             // здесь обновлять таблицу можно, но накладнодж/
+>             //[self.tableViewItem reloadData];
+>         }
+>         else {
+>             // если интервал большой, значит ввод нового кода -
+>             // - создаем новую строку
+>             [dataArray addObject:[NSMutableString stringWithString:text]];
+>         }
+>     }
+>     
+>     return YES;
+> }
+
 * sdf
