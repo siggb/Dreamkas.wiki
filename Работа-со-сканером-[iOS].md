@@ -6,7 +6,8 @@
 * включаем сканер
 * в настройках устройства выбираем Socketmobile[CHS<код>]
 * производится подключение без ввода кодов
-* обмен информацией по каналу сканер-iPad с использованием SDK от SocketMobile
+* обмен информацией по каналу сканер-iPad с использованием SDK от SocketMobile.
+
 Ссылка на SDK и документацию: [here](https://drive.google.com/open?id=0B29lcNJHSMieUzVlSWwyUWhDQ2c&authuser=0).
 
 ### DataLogic
