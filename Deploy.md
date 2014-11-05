@@ -13,9 +13,12 @@ apt-get install ruby1.9.1-dev
 gem install bundler
 ```
 
-#### Mac OS X
+#### Mac OS X (полный деплой)
 ```
 gem install bundler
+cd backend/
+bundle exec cap deploy -S host=ios
+bundle exec cap symfony:env:init -S host=ios
 ```
 
 ### Установка capistrano
