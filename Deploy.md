@@ -13,9 +13,12 @@ apt-get install ruby1.9.1-dev
 gem install bundler
 ```
 
-#### Mac OS X (полный деплой)
+#### Mac OS X
 ```
 gem install bundler
+```
+Деплой:
+```
 cd backend/
 bundle exec cap deploy -S host=ios
 bundle exec cap symfony:env:init -S host=ios
