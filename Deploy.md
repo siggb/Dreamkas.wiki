@@ -19,6 +19,8 @@ gem install bundler
 cd backend/
 bundle exec cap deploy -S host=ios
 bundle exec cap symfony:env:init -S host=ios
+cd ../webfront/
+bundle exec cap staging deploy -S host=ios
 ```
 
 ### Установка capistrano
