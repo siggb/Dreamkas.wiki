@@ -74,3 +74,12 @@ Domain должен быть пустой
 
 #### Сервисы:
 * Build agent для TeamCity для *autotests* и *client side unit tests*
+
+## idokso.lighthouse.cs
+* **OS:** Ubuntu 14.04.1 LTS
+* **IP:** 31.186.100.70
+* **User:** watchman
+* **Password:** watchman
+
+#### Сервисы:
+* Хост для beta.dreamkas.ru
