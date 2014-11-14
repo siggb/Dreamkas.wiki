@@ -1,4 +1,4 @@
-## alexandria.lighthouse.cs
+## alexandria.lighthouse.pro
 * **OS:** Ubuntu 12.10
 * **IP:** 172.16.7.120
 * **User:** watchman
@@ -13,7 +13,7 @@
 
 **env** может быть следующим: *staging*, *autotest*, *dev*
 
-## bellrock.lighthouse.cs
+## bellrock.lighthouse.pro
 * **OS:** Ubuntu 12.10
 * **IP:** 172.16.7.111
 * **User:** watchman
@@ -22,16 +22,16 @@
 #### Сервисы:
 * Build agent для TeamCity для запуска PHPUnit тестов
 
-## coquille.lighthouse.cs
+## coquille.lighthouse.pro
 * **OS:** Ubuntu 12.04
 * **IP:** 37.200.65.151
 * **User:** watchman
 * **Password:** watchman
 
 #### Сервисы:
-* Хост для всех доменов *.lh.cs
+* Хост для всех доменов *.lighthouse.pro
 
-## dorset.lighthouse.cs
+## dorset.lighthouse.pro
 * **OS:** Ubuntu 12.04
 * **IP:** 37.200.69.32
 * **User:** teamcity
@@ -40,7 +40,7 @@
 #### Сервисы:
 * Build agent для TeamCity для запуска PHPUnit тестов
 
-## faro.lighthouse.cs
+## faro.lighthouse.pro
 * **OS:** CentOS 5.9
 * **IP:** 46.182.30.189
 * **User:** watchman
@@ -49,7 +49,7 @@
 #### Сервисы:
 * Centrum
 
-## guia.lighthouse.cs
+## guia.lighthouse.pro
 * **OS:** Ubuntu 12.04
 * **IP:** 178.132.203.223
 * **User:** watchman
@@ -75,7 +75,7 @@ Domain должен быть пустой
 #### Сервисы:
 * Build agent для TeamCity для *autotests* и *client side unit tests*
 
-## idokso.lighthouse.cs
+## idokso.lighthouse.pro
 * **OS:** Ubuntu 14.04.1 LTS
 * **IP:** 31.186.100.70
 * **User:** watchman
@@ -83,3 +83,12 @@ Domain должен быть пустой
 
 #### Сервисы:
 * Хост для beta.dreamkas.ru
+
+## jebha.lighthouse.pro
+* **OS:** Mac OS X 10.10
+* **IP:** 172.16.2.66
+* **User:** admin
+* **Password:** admin
+
+#### Сервисы:
+* iOS teamcity agent
