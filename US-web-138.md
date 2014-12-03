@@ -3,3 +3,5 @@
 **чтобы** он сразу мог начать использовать Дримкас
 
 [прототип](http://ux.lighthouse.pro/#p=dashboard_firstx)
+
+[[сценарий|Scenario-17]]
